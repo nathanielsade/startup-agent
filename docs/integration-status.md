@@ -1,6 +1,6 @@
 # Integration Status
 
-_Generated: 2026-12-17 11:37 UTC_
+_Generated: 2026-12-18 11:07 UTC_
 
 **483 companies** scanned.
 
@@ -8,11 +8,11 @@ _Generated: 2026-12-17 11:37 UTC_
 
 | Status | Count |
 |---|---|
-| failed | 56 |
-| filtered_foreign | 140 |
+| failed | 57 |
+| filtered_foreign | 141 |
 | empty | 54 |
 | unsupported | 0 |
-| ok | 233 |
+| ok | 231 |
 
 ## ⚠️ Broken feeds (fix the seed config)
 
@@ -64,6 +64,7 @@ Redir |
 | Netafim | comeet | Client error '400 Bad Request' for url 'https://www.comeet.co/careers-api/2.0/company/B7.0 |
 | Noble | greenhouse | Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/noble/job |
 | Octup | comeet | Client error '400 Bad Request' for url 'https://www.comeet.co/careers-api/2.0/company/4A.0 |
+| Oligo Security | ashby | Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/oligo' |
 | OpenLegacy | comeet | Client error '400 Bad Request' for url 'https://www.comeet.co/careers-api/2.0/company/C6.0 |
 | OpenWeb | greenhouse | Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/openweb/j |
 | PlayVS | lever | Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/playvs?mode=json'
@@ -88,33 +89,35 @@ F |
 
 | Company | ATS | Jobs (all non-Israel) |
 |---|---|---|
-| 6sense | greenhouse | 38 |
+| 6sense | greenhouse | 35 |
 | A.Team | ashby | 1 |
 | AST SpaceMobile | greenhouse | 255 |
-| AppViewX | greenhouse | 15 |
+| AppViewX | greenhouse | 14 |
 | Appnext | comeet | 2 |
 | Arago | ashby | 16 |
+| Arcadia | lever | 11 |
 | Astra | ashby | 5 |
-| Atom Computing | lever | 51 |
-| Axon | greenhouse | 461 |
+| Atom Computing | lever | 50 |
+| Axon | greenhouse | 449 |
 | Azra Games | greenhouse | 1 |
 | BIScience | comeet | 5 |
 | Battery Ventures | greenhouse | 1 |
 | Beamr | comeet | 1 |
 | Beamup | greenhouse | 2 |
 | Bessemer Venture Partners | greenhouse | 1 |
+| Beyondtrust | greenhouse | 34 |
 | Big Health | lever | 8 |
-| Blumberg Capital | greenhouse | 401 |
-| Bombas | greenhouse | 7 |
-| Branch | greenhouse | 11 |
-| Brave Health | ashby | 53 |
+| Blumberg Capital | greenhouse | 388 |
+| Bombas | greenhouse | 6 |
+| Branch | greenhouse | 9 |
+| Brave Health | ashby | 52 |
 | Brinqa | greenhouse | 1 |
 | Canopy | greenhouse | 1 |
 | Capella Space | greenhouse | 15 |
-| ConsenSys | greenhouse | 9 |
-| Contentsquare | lever | 20 |
-| Corelight | greenhouse | 12 |
-| Cortica | greenhouse | 50 |
+| ConsenSys | greenhouse | 10 |
+| Contentsquare | lever | 19 |
+| Corelight | greenhouse | 13 |
+| Cortica | greenhouse | 55 |
 | DOT Compliance | comeet | 16 |
 | DTCP | ashby | 7 |
 | DailyPay | ashby | 13 |
@@ -127,9 +130,9 @@ F |
 | Didi | greenhouse | 10 |
 | Droxiai | comeet | 2 |
 | Earthforce | ashby | 1 |
-| Eko | lever | 8 |
+| Eko | lever | 7 |
 | Enigma Technologies | greenhouse | 6 |
-| Epic Games | greenhouse | 103 |
+| Epic Games | greenhouse | 105 |
 | Eternal | lever | 4 |
 | Firebolt | comeet | 3 |
 | Firefly | lever | 3 |
@@ -140,43 +143,42 @@ F |
 | Grover | greenhouse | 5 |
 | HYPR | greenhouse | 6 |
 | Home365 | bamboohr | 11 |
-| Human Interest | greenhouse | 51 |
-| Hyperscience | ashby | 3 |
+| Human Interest | greenhouse | 49 |
+| Hyperscience | ashby | 2 |
 | ISEE | lever | 31 |
-| Immuta | lever | 7 |
-| Jane Technologies | lever | 5 |
+| Immuta | lever | 8 |
+| Jane Technologies | lever | 6 |
 | JetInsight | greenhouse | 2 |
-| JumpCloud | lever | 32 |
+| JumpCloud | lever | 31 |
 | Juno | greenhouse | 5 |
 | Kendago | comeet | 6 |
 | Kraus Hamdani Aerospace | greenhouse | 13 |
 | Krypton | lever | 3 |
-| Latitude | greenhouse | 21 |
+| Latitude | greenhouse | 20 |
 | Lightforceorthodontics | greenhouse | 25 |
 | Lightspeed Financial Services | ashby | 10 |
-| LucidLink | ashby | 3 |
+| LucidLink | ashby | 4 |
 | Lumusvision | comeet | 1 |
-| Lyft | greenhouse | 144 |
+| Lyft | greenhouse | 148 |
 | Lyric | ashby | 19 |
 | Makersite | recruitee | 5 |
-| Mixpanel | greenhouse | 37 |
+| Mixpanel | greenhouse | 38 |
 | Montecarlodata | ashby | 10 |
-| Multiverse | ashby | 17 |
+| Multiverse | ashby | 15 |
 | Mysten Labs | ashby | 4 |
-| N26 | greenhouse | 24 |
+| N26 | greenhouse | 21 |
 | Navina | comeet | 12 |
 | Nift | greenhouse | 9 |
-| NightDragon | greenhouse | 45 |
+| NightDragon | greenhouse | 44 |
 | Nirmata | greenhouse | 2 |
 | Obligo | greenhouse | 3 |
-| Oligo Security | ashby | 4 |
 | OnRamp | ashby | 2 |
 | Onestep | comeet | 2 |
 | Orchard | greenhouse | 32 |
 | Orchid Security | comeet | 5 |
 | Ordergroove | greenhouse | 5 |
-| Pagaya | greenhouse | 10 |
-| Palantir Technologies | lever | 312 |
+| Pagaya | greenhouse | 11 |
+| Palantir Technologies | lever | 314 |
 | Paradox | ashby | 9 |
 | Peak | greenhouse | 57 |
 | Phasevtrials | greenhouse | 11 |
@@ -187,29 +189,29 @@ F |
 | Rec | ashby | 10 |
 | Redefine Meat | comeet | 3 |
 | Reltio | greenhouse | 32 |
-| Ro | lever | 54 |
-| Saga Education | greenhouse | 11 |
+| Ro | lever | 53 |
+| Saga Education | greenhouse | 12 |
 | Sagetap | ashby | 1 |
-| Sauce | lever | 8 |
+| Sauce | lever | 9 |
 | Scopely | greenhouse | 151 |
 | ServiceNow | smartrecruiters | 1 |
 | Shield. | greenhouse | 1 |
 | Silk | comeet | 2 |
 | SmartAsset | greenhouse | 1 |
-| SoFi | greenhouse | 64 |
+| SoFi | greenhouse | 67 |
 | Stream Security | ashby | 9 |
 | Swiftly | lever | 1 |
 | Syqe | comeet | 1 |
-| Sysdig | lever | 30 |
+| Sysdig | lever | 29 |
 | TPG | greenhouse | 10 |
 | Tailor Brands | comeet | 6 |
 | Tala | lever | 8 |
-| Testlio | greenhouse | 7 |
+| Testlio | greenhouse | 10 |
 | Tomo | ashby | 11 |
 | Tovala | lever | 15 |
 | Tulip | greenhouse | 62 |
-| Upstart | greenhouse | 66 |
-| Vanta | ashby | 39 |
+| Upstart | greenhouse | 59 |
+| Vanta | ashby | 40 |
 | Veeam | greenhouse | 215 |
 | Velocity | ashby | 10 |
 | Veracode | greenhouse | 12 |
@@ -217,12 +219,12 @@ F |
 | Vhive | comeet | 2 |
 | Virtru | greenhouse | 8 |
 | Volley | ashby | 1 |
-| Vonage (Israel) | greenhouse | 27 |
+| Vonage (Israel) | greenhouse | 24 |
 | Webbing | comeet | 19 |
 | Webselenese | comeet | 3 |
 | Webz | comeet | 1 |
 | Western Digital | smartrecruiters | 100 |
-| Zefr | ashby | 4 |
+| Zefr | ashby | 3 |
 | Zesty | comeet | 5 |
 | Zimperium | lever | 22 |
 | Zubale | bamboohr | 22 |
@@ -272,6 +274,7 @@ F |
 | Netafim | comeet | failed | 0 | 0 |
 | Noble | greenhouse | failed | 0 | 0 |
 | Octup | comeet | failed | 0 | 0 |
+| Oligo Security | ashby | failed | 0 | 0 |
 | OpenLegacy | comeet | failed | 0 | 0 |
 | OpenWeb | greenhouse | failed | 0 | 0 |
 | PlayVS | lever | failed | 0 | 0 |
@@ -289,33 +292,35 @@ F |
 | Wilco | greenhouse | failed | 0 | 0 |
 | Zafran Io | comeet | failed | 0 | 0 |
 | zenity | comeet | failed | 0 | 0 |
-| 6sense | greenhouse | filtered_foreign | 38 | 0 |
+| 6sense | greenhouse | filtered_foreign | 35 | 0 |
 | A.Team | ashby | filtered_foreign | 1 | 0 |
 | AST SpaceMobile | greenhouse | filtered_foreign | 255 | 0 |
-| AppViewX | greenhouse | filtered_foreign | 15 | 0 |
+| AppViewX | greenhouse | filtered_foreign | 14 | 0 |
 | Appnext | comeet | filtered_foreign | 2 | 0 |
 | Arago | ashby | filtered_foreign | 16 | 0 |
+| Arcadia | lever | filtered_foreign | 11 | 0 |
 | Astra | ashby | filtered_foreign | 5 | 0 |
-| Atom Computing | lever | filtered_foreign | 51 | 0 |
-| Axon | greenhouse | filtered_foreign | 461 | 0 |
+| Atom Computing | lever | filtered_foreign | 50 | 0 |
+| Axon | greenhouse | filtered_foreign | 449 | 0 |
 | Azra Games | greenhouse | filtered_foreign | 1 | 0 |
 | BIScience | comeet | filtered_foreign | 5 | 0 |
 | Battery Ventures | greenhouse | filtered_foreign | 1 | 0 |
 | Beamr | comeet | filtered_foreign | 1 | 0 |
 | Beamup | greenhouse | filtered_foreign | 2 | 0 |
 | Bessemer Venture Partners | greenhouse | filtered_foreign | 1 | 0 |
+| Beyondtrust | greenhouse | filtered_foreign | 34 | 0 |
 | Big Health | lever | filtered_foreign | 8 | 0 |
-| Blumberg Capital | greenhouse | filtered_foreign | 401 | 0 |
-| Bombas | greenhouse | filtered_foreign | 7 | 0 |
-| Branch | greenhouse | filtered_foreign | 11 | 0 |
-| Brave Health | ashby | filtered_foreign | 53 | 0 |
+| Blumberg Capital | greenhouse | filtered_foreign | 388 | 0 |
+| Bombas | greenhouse | filtered_foreign | 6 | 0 |
+| Branch | greenhouse | filtered_foreign | 9 | 0 |
+| Brave Health | ashby | filtered_foreign | 52 | 0 |
 | Brinqa | greenhouse | filtered_foreign | 1 | 0 |
 | Canopy | greenhouse | filtered_foreign | 1 | 0 |
 | Capella Space | greenhouse | filtered_foreign | 15 | 0 |
-| ConsenSys | greenhouse | filtered_foreign | 9 | 0 |
-| Contentsquare | lever | filtered_foreign | 20 | 0 |
-| Corelight | greenhouse | filtered_foreign | 12 | 0 |
-| Cortica | greenhouse | filtered_foreign | 50 | 0 |
+| ConsenSys | greenhouse | filtered_foreign | 10 | 0 |
+| Contentsquare | lever | filtered_foreign | 19 | 0 |
+| Corelight | greenhouse | filtered_foreign | 13 | 0 |
+| Cortica | greenhouse | filtered_foreign | 55 | 0 |
 | DOT Compliance | comeet | filtered_foreign | 16 | 0 |
 | DTCP | ashby | filtered_foreign | 7 | 0 |
 | DailyPay | ashby | filtered_foreign | 13 | 0 |
@@ -328,9 +333,9 @@ F |
 | Didi | greenhouse | filtered_foreign | 10 | 0 |
 | Droxiai | comeet | filtered_foreign | 2 | 0 |
 | Earthforce | ashby | filtered_foreign | 1 | 0 |
-| Eko | lever | filtered_foreign | 8 | 0 |
+| Eko | lever | filtered_foreign | 7 | 0 |
 | Enigma Technologies | greenhouse | filtered_foreign | 6 | 0 |
-| Epic Games | greenhouse | filtered_foreign | 103 | 0 |
+| Epic Games | greenhouse | filtered_foreign | 105 | 0 |
 | Eternal | lever | filtered_foreign | 4 | 0 |
 | Firebolt | comeet | filtered_foreign | 3 | 0 |
 | Firefly | lever | filtered_foreign | 3 | 0 |
@@ -341,43 +346,42 @@ F |
 | Grover | greenhouse | filtered_foreign | 5 | 0 |
 | HYPR | greenhouse | filtered_foreign | 6 | 0 |
 | Home365 | bamboohr | filtered_foreign | 11 | 0 |
-| Human Interest | greenhouse | filtered_foreign | 51 | 0 |
-| Hyperscience | ashby | filtered_foreign | 3 | 0 |
+| Human Interest | greenhouse | filtered_foreign | 49 | 0 |
+| Hyperscience | ashby | filtered_foreign | 2 | 0 |
 | ISEE | lever | filtered_foreign | 31 | 0 |
-| Immuta | lever | filtered_foreign | 7 | 0 |
-| Jane Technologies | lever | filtered_foreign | 5 | 0 |
+| Immuta | lever | filtered_foreign | 8 | 0 |
+| Jane Technologies | lever | filtered_foreign | 6 | 0 |
 | JetInsight | greenhouse | filtered_foreign | 2 | 0 |
-| JumpCloud | lever | filtered_foreign | 32 | 0 |
+| JumpCloud | lever | filtered_foreign | 31 | 0 |
 | Juno | greenhouse | filtered_foreign | 5 | 0 |
 | Kendago | comeet | filtered_foreign | 6 | 0 |
 | Kraus Hamdani Aerospace | greenhouse | filtered_foreign | 13 | 0 |
 | Krypton | lever | filtered_foreign | 3 | 0 |
-| Latitude | greenhouse | filtered_foreign | 21 | 0 |
+| Latitude | greenhouse | filtered_foreign | 20 | 0 |
 | Lightforceorthodontics | greenhouse | filtered_foreign | 25 | 0 |
 | Lightspeed Financial Services | ashby | filtered_foreign | 10 | 0 |
-| LucidLink | ashby | filtered_foreign | 3 | 0 |
+| LucidLink | ashby | filtered_foreign | 4 | 0 |
 | Lumusvision | comeet | filtered_foreign | 1 | 0 |
-| Lyft | greenhouse | filtered_foreign | 144 | 0 |
+| Lyft | greenhouse | filtered_foreign | 148 | 0 |
 | Lyric | ashby | filtered_foreign | 19 | 0 |
 | Makersite | recruitee | filtered_foreign | 5 | 0 |
-| Mixpanel | greenhouse | filtered_foreign | 37 | 0 |
+| Mixpanel | greenhouse | filtered_foreign | 38 | 0 |
 | Montecarlodata | ashby | filtered_foreign | 10 | 0 |
-| Multiverse | ashby | filtered_foreign | 17 | 0 |
+| Multiverse | ashby | filtered_foreign | 15 | 0 |
 | Mysten Labs | ashby | filtered_foreign | 4 | 0 |
-| N26 | greenhouse | filtered_foreign | 24 | 0 |
+| N26 | greenhouse | filtered_foreign | 21 | 0 |
 | Navina | comeet | filtered_foreign | 12 | 0 |
 | Nift | greenhouse | filtered_foreign | 9 | 0 |
-| NightDragon | greenhouse | filtered_foreign | 45 | 0 |
+| NightDragon | greenhouse | filtered_foreign | 44 | 0 |
 | Nirmata | greenhouse | filtered_foreign | 2 | 0 |
 | Obligo | greenhouse | filtered_foreign | 3 | 0 |
-| Oligo Security | ashby | filtered_foreign | 4 | 0 |
 | OnRamp | ashby | filtered_foreign | 2 | 0 |
 | Onestep | comeet | filtered_foreign | 2 | 0 |
 | Orchard | greenhouse | filtered_foreign | 32 | 0 |
 | Orchid Security | comeet | filtered_foreign | 5 | 0 |
 | Ordergroove | greenhouse | filtered_foreign | 5 | 0 |
-| Pagaya | greenhouse | filtered_foreign | 10 | 0 |
-| Palantir Technologies | lever | filtered_foreign | 312 | 0 |
+| Pagaya | greenhouse | filtered_foreign | 11 | 0 |
+| Palantir Technologies | lever | filtered_foreign | 314 | 0 |
 | Paradox | ashby | filtered_foreign | 9 | 0 |
 | Peak | greenhouse | filtered_foreign | 57 | 0 |
 | Phasevtrials | greenhouse | filtered_foreign | 11 | 0 |
@@ -388,29 +392,29 @@ F |
 | Rec | ashby | filtered_foreign | 10 | 0 |
 | Redefine Meat | comeet | filtered_foreign | 3 | 0 |
 | Reltio | greenhouse | filtered_foreign | 32 | 0 |
-| Ro | lever | filtered_foreign | 54 | 0 |
-| Saga Education | greenhouse | filtered_foreign | 11 | 0 |
+| Ro | lever | filtered_foreign | 53 | 0 |
+| Saga Education | greenhouse | filtered_foreign | 12 | 0 |
 | Sagetap | ashby | filtered_foreign | 1 | 0 |
-| Sauce | lever | filtered_foreign | 8 | 0 |
+| Sauce | lever | filtered_foreign | 9 | 0 |
 | Scopely | greenhouse | filtered_foreign | 151 | 0 |
 | ServiceNow | smartrecruiters | filtered_foreign | 1 | 0 |
 | Shield. | greenhouse | filtered_foreign | 1 | 0 |
 | Silk | comeet | filtered_foreign | 2 | 0 |
 | SmartAsset | greenhouse | filtered_foreign | 1 | 0 |
-| SoFi | greenhouse | filtered_foreign | 64 | 0 |
+| SoFi | greenhouse | filtered_foreign | 67 | 0 |
 | Stream Security | ashby | filtered_foreign | 9 | 0 |
 | Swiftly | lever | filtered_foreign | 1 | 0 |
 | Syqe | comeet | filtered_foreign | 1 | 0 |
-| Sysdig | lever | filtered_foreign | 30 | 0 |
+| Sysdig | lever | filtered_foreign | 29 | 0 |
 | TPG | greenhouse | filtered_foreign | 10 | 0 |
 | Tailor Brands | comeet | filtered_foreign | 6 | 0 |
 | Tala | lever | filtered_foreign | 8 | 0 |
-| Testlio | greenhouse | filtered_foreign | 7 | 0 |
+| Testlio | greenhouse | filtered_foreign | 10 | 0 |
 | Tomo | ashby | filtered_foreign | 11 | 0 |
 | Tovala | lever | filtered_foreign | 15 | 0 |
 | Tulip | greenhouse | filtered_foreign | 62 | 0 |
-| Upstart | greenhouse | filtered_foreign | 66 | 0 |
-| Vanta | ashby | filtered_foreign | 39 | 0 |
+| Upstart | greenhouse | filtered_foreign | 59 | 0 |
+| Vanta | ashby | filtered_foreign | 40 | 0 |
 | Veeam | greenhouse | filtered_foreign | 215 | 0 |
 | Velocity | ashby | filtered_foreign | 10 | 0 |
 | Veracode | greenhouse | filtered_foreign | 12 | 0 |
@@ -418,12 +422,12 @@ F |
 | Vhive | comeet | filtered_foreign | 2 | 0 |
 | Virtru | greenhouse | filtered_foreign | 8 | 0 |
 | Volley | ashby | filtered_foreign | 1 | 0 |
-| Vonage (Israel) | greenhouse | filtered_foreign | 27 | 0 |
+| Vonage (Israel) | greenhouse | filtered_foreign | 24 | 0 |
 | Webbing | comeet | filtered_foreign | 19 | 0 |
 | Webselenese | comeet | filtered_foreign | 3 | 0 |
 | Webz | comeet | filtered_foreign | 1 | 0 |
 | Western Digital | smartrecruiters | filtered_foreign | 100 | 0 |
-| Zefr | ashby | filtered_foreign | 4 | 0 |
+| Zefr | ashby | filtered_foreign | 3 | 0 |
 | Zesty | comeet | filtered_foreign | 5 | 0 |
 | Zimperium | lever | filtered_foreign | 22 | 0 |
 | Zubale | bamboohr | filtered_foreign | 22 | 0 |
@@ -431,6 +435,7 @@ F |
 | super.AI | greenhouse | filtered_foreign | 2 | 0 |
 | 4manalytics | comeet | empty | 0 | 0 |
 | Alpha Medical | ashby | empty | 0 | 0 |
+| Amimon | comeet | empty | 0 | 0 |
 | Armis | greenhouse | empty | 0 | 0 |
 | BeeHero | comeet | empty | 0 | 0 |
 | Bizzabo | comeet | empty | 0 | 0 |
@@ -474,7 +479,6 @@ F |
 | Seasecuirty | comeet | empty | 0 | 0 |
 | Sensi.AI | comeet | empty | 0 | 0 |
 | SignalWire | ashby | empty | 0 | 0 |
-| Supercom | comeet | empty | 0 | 0 |
 | Swiftly | lever | empty | 0 | 0 |
 | Torii | greenhouse | empty | 0 | 0 |
 | Tymely AI | comeet | empty | 0 | 0 |
@@ -484,18 +488,17 @@ F |
 | eko | greenhouse | empty | 0 | 0 |
 | withco | ashby | empty | 0 | 0 |
 | A Place for Mom | ashby | ok | 34 | 1 |
-| About | greenhouse | ok | 238 | 1 |
+| About | greenhouse | ok | 233 | 1 |
 | Abra-it | comeet | ok | 39 | 1 |
 | Activefence | comeet | ok | 37 | 17 |
 | Afresh Technologies | greenhouse | ok | 13 | 2 |
-| Agora | comeet | ok | 7 | 4 |
-| Airwallex | ashby | ok | 529 | 5 |
+| Agora | comeet | ok | 6 | 3 |
+| Airwallex | ashby | ok | 522 | 5 |
 | Aka Food | comeet | ok | 1 | 1 |
 | Alchemy | ashby | ok | 14 | 1 |
 | Aligned | greenhouse | ok | 4 | 3 |
 | Allbetter | comeet | ok | 1 | 1 |
 | Allied-Universal-Em | comeet | ok | 1 | 1 |
-| Amimon | comeet | ok | 1 | 1 |
 | Anima | ashby | ok | 7 | 1 |
 | Apiiro | greenhouse | ok | 4 | 4 |
 | AppsFlyer | greenhouse | ok | 49 | 21 |
@@ -503,66 +506,64 @@ F |
 | Appstock | comeet | ok | 1 | 1 |
 | Aqua Security | comeet | ok | 5 | 3 |
 | Aquant | ashby | ok | 5 | 1 |
-| Arcadia | lever | ok | 11 | 1 |
 | Arpeely | comeet | ok | 12 | 12 |
 | Askai | comeet | ok | 6 | 3 |
-| Asteralabs | greenhouse | ok | 188 | 44 |
+| Asteralabs | greenhouse | ok | 184 | 44 |
 | Atbayjobs | greenhouse | ok | 22 | 1 |
 | Atera | comeet | ok | 2 | 1 |
-| Augury | greenhouse | ok | 9 | 2 |
+| Augury | greenhouse | ok | 8 | 1 |
 | Autobrains | comeet | ok | 8 | 4 |
 | Autods | greenhouse | ok | 5 | 5 |
-| Automatit | comeet | ok | 19 | 4 |
+| Automatit | comeet | ok | 18 | 3 |
 | Axonius | greenhouse | ok | 19 | 4 |
-| Beyondtrust | greenhouse | ok | 36 | 1 |
 | BioCatch | lever | ok | 13 | 5 |
 | Blinkops | comeet | ok | 13 | 3 |
-| Blockaid | comeet | ok | 9 | 2 |
+| Blockaid | comeet | ok | 7 | 1 |
 | BlueGreen Water Technologies | comeet | ok | 2 | 1 |
 | Bluewhite | comeet | ok | 1 | 1 |
 | Boaideas | comeet | ok | 3 | 3 |
-| Bottomline | greenhouse | ok | 34 | 1 |
+| Bottomline | greenhouse | ok | 33 | 1 |
 | Brainpop | greenhouse | ok | 5 | 2 |
 | Buyme | comeet | ok | 5 | 5 |
 | Candex | ashby | ok | 6 | 3 |
 | Cardosystems | comeet | ok | 10 | 8 |
-| Cato Networks | greenhouse | ok | 117 | 48 |
+| Cato Networks | greenhouse | ok | 115 | 47 |
 | Cellebrite | comeet | ok | 27 | 9 |
 | Cglms | comeet | ok | 4 | 4 |
-| Chainalysis | ashby | ok | 49 | 8 |
+| Chainalysis | ashby | ok | 54 | 8 |
 | Chargeafter | comeet | ok | 4 | 1 |
 | Chargeflow | comeet | ok | 5 | 1 |
-| Clinch | comeet | ok | 10 | 3 |
+| Clinch | comeet | ok | 9 | 3 |
 | CodiumAI | comeet | ok | 11 | 4 |
-| Cognyte | comeet | ok | 33 | 8 |
+| Cognyte | comeet | ok | 32 | 8 |
 | Commbox | comeet | ok | 3 | 2 |
 | Crossriver | comeet | ok | 18 | 18 |
 | Crusoe | ashby | ok | 246 | 4 |
-| Cyera | comeet | ok | 233 | 25 |
+| Cyera | comeet | ok | 231 | 25 |
 | Cylus | greenhouse | ok | 7 | 4 |
 | Cymotive | comeet | ok | 1 | 1 |
-| Cymulate | greenhouse | ok | 7 | 2 |
-| Cynet | comeet | ok | 10 | 2 |
+| Cymulate | greenhouse | ok | 8 | 2 |
+| Cynet | comeet | ok | 14 | 2 |
 | D-Fend Solutions | lever | ok | 37 | 27 |
 | DataRails | greenhouse | ok | 8 | 4 |
-| Databricks | greenhouse | ok | 771 | 4 |
-| Dealhub | comeet | ok | 27 | 20 |
+| Databricks | greenhouse | ok | 751 | 4 |
+| Dealhub | comeet | ok | 28 | 19 |
 | Deltagalil | comeet | ok | 47 | 9 |
 | Descope | greenhouse | ok | 8 | 1 |
 | Draftt | comeet | ok | 1 | 1 |
-| Drw | greenhouse | ok | 143 | 4 |
+| Drw | greenhouse | ok | 142 | 4 |
 | DustPhotonics | comeet | ok | 2 | 1 |
 | Duve | comeet | ok | 4 | 1 |
 | EasySend | comeet | ok | 3 | 3 |
 | Eitanmedical | comeet | ok | 10 | 9 |
 | Elastic | greenhouse | ok | 310 | 4 |
-| Eleos Health | greenhouse | ok | 16 | 8 |
+| Eleos Health | greenhouse | ok | 17 | 8 |
 | Enercon | comeet | ok | 11 | 9 |
 | Enlightenergy | comeet | ok | 52 | 21 |
 | Eteacher | comeet | ok | 12 | 1 |
-| Exodigo | comeet | ok | 30 | 6 |
+| Exodigo | comeet | ok | 35 | 6 |
 | Eyesatop | comeet | ok | 13 | 7 |
-| Facilities | comeet | ok | 5 | 2 |
+| Facilities | comeet | ok | 7 | 2 |
 | Feverup | greenhouse | ok | 594 | 2 |
 | Figma | greenhouse | ok | 155 | 4 |
 | Finout | ashby | ok | 14 | 2 |
@@ -578,14 +579,14 @@ F |
 | Grain | comeet | ok | 3 | 2 |
 | Groundcover | comeet | ok | 23 | 10 |
 | Guard | comeet | ok | 13 | 13 |
-| Guesty | comeet | ok | 40 | 10 |
+| Guesty | comeet | ok | 37 | 9 |
 | Guidde | greenhouse | ok | 8 | 3 |
 | Guideline | comeet | ok | 7 | 7 |
 | HUMAN | ashby | ok | 10 | 2 |
-| Hexagate | ashby | ok | 49 | 8 |
-| HoneyBook | ashby | ok | 7 | 7 |
+| Hexagate | ashby | ok | 54 | 8 |
+| HoneyBook | ashby | ok | 8 | 8 |
 | Houzz | lever | ok | 8 | 4 |
-| Hypernative | comeet | ok | 10 | 2 |
+| Hypernative | comeet | ok | 11 | 3 |
 | Incredibuild | comeet | ok | 4 | 4 |
 | Inmanage | comeet | ok | 7 | 7 |
 | Insightec | comeet | ok | 30 | 8 |
@@ -593,13 +594,13 @@ F |
 | Ivix | comeet | ok | 4 | 3 |
 | JFrog | greenhouse | ok | 85 | 22 |
 | Jamf | greenhouse | ok | 22 | 1 |
-| Jennifer Airobotics | comeet | ok | 18 | 18 |
-| Kaltura | comeet | ok | 27 | 14 |
+| Jennifer Airobotics | comeet | ok | 17 | 17 |
+| Kaltura | comeet | ok | 26 | 14 |
 | Kelasys | comeet | ok | 59 | 28 |
 | Ledge | ashby | ok | 4 | 2 |
-| Legitsecurity.Com | comeet | ok | 4 | 4 |
+| Legitsecurity.Com | comeet | ok | 3 | 3 |
 | Lemalabs | comeet | ok | 4 | 4 |
-| Lendbuzz | lever | ok | 54 | 6 |
+| Lendbuzz | lever | ok | 52 | 4 |
 | Leverate | comeet | ok | 4 | 1 |
 | Lilt-production | ashby | ok | 463 | 19 |
 | Linxsecurity | comeet | ok | 17 | 6 |
@@ -613,23 +614,23 @@ F |
 | Meron Capital | greenhouse | ok | 28 | 2 |
 | Minimus | comeet | ok | 2 | 2 |
 | Mixtiles | greenhouse | ok | 11 | 9 |
-| Mongodb | greenhouse | ok | 449 | 5 |
+| Mongodb | greenhouse | ok | 450 | 5 |
 | Moonshot | comeet | ok | 2 | 2 |
 | Morphisec | comeet | ok | 6 | 3 |
-| Mprest | comeet | ok | 11 | 11 |
-| Nanit | greenhouse | ok | 6 | 1 |
+| Mprest | comeet | ok | 10 | 10 |
+| Nanit | greenhouse | ok | 7 | 1 |
 | Native | comeet | ok | 4 | 3 |
-| Nebius | greenhouse | ok | 328 | 26 |
-| Nextinsurance | greenhouse | ok | 35 | 14 |
-| Nice | greenhouse | ok | 161 | 16 |
+| Nebius | greenhouse | ok | 317 | 26 |
+| Nextinsurance | greenhouse | ok | 34 | 14 |
+| Nice | greenhouse | ok | 159 | 18 |
 | NoTraffic | comeet | ok | 16 | 3 |
 | Nominal | comeet | ok | 5 | 1 |
 | Novidea | ashby | ok | 2 | 2 |
-| OPSWAT | greenhouse | ok | 98 | 5 |
+| OPSWAT | greenhouse | ok | 102 | 5 |
 | Offchain Labs | lever | ok | 9 | 5 |
-| Okta | greenhouse | ok | 336 | 2 |
-| Onapsis | greenhouse | ok | 18 | 2 |
-| Onezerobank | comeet | ok | 16 | 15 |
+| Okta | greenhouse | ok | 337 | 2 |
+| Onapsis | greenhouse | ok | 19 | 2 |
+| Onezerobank | comeet | ok | 18 | 17 |
 | Optimove | greenhouse | ok | 4 | 1 |
 | Orca Security | greenhouse | ok | 14 | 2 |
 | Orca-Ai | comeet | ok | 5 | 3 |
@@ -638,12 +639,12 @@ F |
 | Panorays | comeet | ok | 5 | 1 |
 | Paragon | comeet | ok | 13 | 12 |
 | Passportcard | comeet | ok | 12 | 11 |
-| Payoneer | greenhouse | ok | 94 | 18 |
-| Pendo | greenhouse | ok | 20 | 2 |
+| Payoneer | greenhouse | ok | 98 | 20 |
+| Pendo | greenhouse | ok | 19 | 2 |
 | Penlink | comeet | ok | 13 | 3 |
-| Penumbrainc | lever | ok | 85 | 1 |
+| Penumbrainc | lever | ok | 88 | 1 |
 | People.ai | lever | ok | 5 | 4 |
-| Pingidentity | greenhouse | ok | 75 | 3 |
+| Pingidentity | greenhouse | ok | 69 | 2 |
 | Placerlabs | greenhouse | ok | 16 | 5 |
 | Playtech | smartrecruiters | ok | 97 | 1 |
 | PointFive | ashby | ok | 9 | 6 |
@@ -655,13 +656,13 @@ F |
 | Razorlabs | comeet | ok | 10 | 5 |
 | Regulus | comeet | ok | 19 | 19 |
 | Riskified | greenhouse | ok | 53 | 22 |
-| Rubrik | greenhouse | ok | 235 | 5 |
+| Rubrik | greenhouse | ok | 232 | 5 |
 | SESO | greenhouse | ok | 7 | 1 |
 | Safebreach | greenhouse | ok | 7 | 3 |
-| Salt Security | greenhouse | ok | 16 | 3 |
+| Salt Security | greenhouse | ok | 15 | 3 |
 | Samsung Next | greenhouse | ok | 2 | 1 |
 | Sayanchor | comeet | ok | 8 | 4 |
-| Sayari | greenhouse | ok | 25 | 1 |
+| Sayari | greenhouse | ok | 24 | 1 |
 | Saymine | comeet | ok | 3 | 1 |
 | ScaleOps | comeet | ok | 53 | 30 |
 | Scopio Labs | comeet | ok | 1 | 1 |
@@ -669,23 +670,24 @@ F |
 | Sedric | comeet | ok | 4 | 3 |
 | Seekingalpha | comeet | ok | 7 | 1 |
 | Seemplicity | comeet | ok | 3 | 1 |
-| Sentinelone | greenhouse | ok | 174 | 16 |
+| Sentinelone | greenhouse | ok | 167 | 16 |
 | Sett | comeet | ok | 21 | 21 |
 | Sidelines Group | comeet | ok | 7 | 7 |
-| Silverfort | comeet | ok | 26 | 9 |
-| SimilarWeb | greenhouse | ok | 43 | 16 |
+| Silverfort | comeet | ok | 28 | 9 |
+| SimilarWeb | greenhouse | ok | 40 | 16 |
 | Skai | comeet | ok | 39 | 4 |
 | Speechify | greenhouse | ok | 246 | 246 |
 | Storyblok | greenhouse | ok | 7 | 7 |
-| Stripe | greenhouse | ok | 737 | 4 |
-| Superplay | comeet | ok | 14 | 10 |
+| Stripe | greenhouse | ok | 741 | 4 |
+| Supercom | comeet | ok | 1 | 1 |
+| Superplay | comeet | ok | 15 | 11 |
 | Surecomp | comeet | ok | 5 | 1 |
 | Sweet Security | greenhouse | ok | 7 | 3 |
-| TAU Ventures | greenhouse | ok | 62 | 1 |
-| Taboola | greenhouse | ok | 28 | 6 |
+| TAU Ventures | greenhouse | ok | 63 | 1 |
+| Taboola | greenhouse | ok | 29 | 6 |
 | Tango | comeet | ok | 3 | 1 |
-| Teads | greenhouse | ok | 43 | 1 |
-| Tenableinc | greenhouse | ok | 55 | 4 |
+| Teads | greenhouse | ok | 42 | 1 |
+| Tenableinc | greenhouse | ok | 54 | 4 |
 | Tenengroup | comeet | ok | 9 | 5 |
 | Terra | ashby | ok | 14 | 3 |
 | The Garage | ashby | ok | 16 | 1 |
@@ -693,22 +695,22 @@ F |
 | Torq | greenhouse | ok | 43 | 3 |
 | Travelier | comeet | ok | 22 | 1 |
 | TriEye | comeet | ok | 5 | 5 |
-| Tripledot Studios | greenhouse | ok | 97 | 2 |
+| Tripledot Studios | greenhouse | ok | 92 | 1 |
 | Truvid | comeet | ok | 3 | 3 |
 | Twingate | lever | ok | 3 | 3 |
 | Unframe | greenhouse | ok | 31 | 7 |
 | Unit | ashby | ok | 1 | 1 |
-| Upwind | comeet | ok | 91 | 22 |
+| Upwind | comeet | ok | 89 | 21 |
 | Utila | comeet | ok | 7 | 5 |
 | Vastdata | comeet | ok | 260 | 41 |
 | Vectoriousmedtech | comeet | ok | 2 | 1 |
-| Vega | comeet | ok | 28 | 7 |
+| Vega | comeet | ok | 31 | 7 |
 | Venncity | greenhouse | ok | 11 | 5 |
 | Vi | comeet | ok | 14 | 4 |
-| Vpgsensors | comeet | ok | 114 | 16 |
-| Weski | comeet | ok | 7 | 5 |
+| Vpgsensors | comeet | ok | 115 | 17 |
+| Weski | comeet | ok | 6 | 5 |
 | Wiliot | comeet | ok | 16 | 8 |
-| Wiz | greenhouse | ok | 84 | 30 |
+| Wiz | greenhouse | ok | 85 | 30 |
 | Yotpo | greenhouse | ok | 6 | 4 |
 | Youappi | comeet | ok | 6 | 1 |
 | Zencity | comeet | ok | 1 | 1 |
