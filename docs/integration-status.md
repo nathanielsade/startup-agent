@@ -1,6 +1,6 @@
 # Integration Status
 
-_Generated: 2026-12-25 12:10 UTC_
+_Generated: 2026-12-26 11:38 UTC_
 
 **483 companies** scanned.
 
@@ -113,7 +113,7 @@ Redirect  |
 | Bessemer Venture Partners | greenhouse | 1 |
 | Beyondtrust | greenhouse | 33 |
 | Big Health | lever | 8 |
-| Blumberg Capital | greenhouse | 387 |
+| Blumberg Capital | greenhouse | 386 |
 | Bombas | greenhouse | 8 |
 | Branch | greenhouse | 9 |
 | Brave Health | ashby | 52 |
@@ -317,7 +317,7 @@ Redirect  |
 | Bessemer Venture Partners | greenhouse | filtered_foreign | 1 | 0 |
 | Beyondtrust | greenhouse | filtered_foreign | 33 | 0 |
 | Big Health | lever | filtered_foreign | 8 | 0 |
-| Blumberg Capital | greenhouse | filtered_foreign | 387 | 0 |
+| Blumberg Capital | greenhouse | filtered_foreign | 386 | 0 |
 | Bombas | greenhouse | filtered_foreign | 8 | 0 |
 | Branch | greenhouse | filtered_foreign | 9 | 0 |
 | Brave Health | ashby | filtered_foreign | 52 | 0 |
@@ -495,7 +495,7 @@ Redirect  |
 | Abra-it | comeet | ok | 39 | 1 |
 | Activefence | comeet | ok | 32 | 14 |
 | Afresh Technologies | greenhouse | ok | 13 | 2 |
-| Agora | comeet | ok | 7 | 4 |
+| Agora | comeet | ok | 6 | 4 |
 | Airwallex | ashby | ok | 526 | 5 |
 | Aka Food | comeet | ok | 1 | 1 |
 | Alchemy | ashby | ok | 14 | 1 |
@@ -596,7 +596,7 @@ Redirect  |
 | Ironscales | comeet | ok | 6 | 4 |
 | Ivix | comeet | ok | 4 | 3 |
 | JFrog | greenhouse | ok | 85 | 21 |
-| Jamf | greenhouse | ok | 20 | 1 |
+| Jamf | greenhouse | ok | 21 | 1 |
 | Jennifer Airobotics | comeet | ok | 19 | 19 |
 | Kaltura | comeet | ok | 25 | 13 |
 | Kelasys | comeet | ok | 60 | 28 |
@@ -623,7 +623,7 @@ Redirect  |
 | Mprest | comeet | ok | 9 | 9 |
 | Nanit | greenhouse | ok | 8 | 1 |
 | Native | comeet | ok | 4 | 3 |
-| Nebius | greenhouse | ok | 315 | 24 |
+| Nebius | greenhouse | ok | 316 | 24 |
 | Nextinsurance | greenhouse | ok | 34 | 14 |
 | Nice | greenhouse | ok | 160 | 17 |
 | NoTraffic | comeet | ok | 25 | 11 |
@@ -668,7 +668,7 @@ Redirect  |
 | Sayari | greenhouse | ok | 21 | 1 |
 | Saymine | comeet | ok | 3 | 1 |
 | ScaleOps | comeet | ok | 53 | 30 |
-| Scopely | greenhouse | ok | 158 | 3 |
+| Scopely | greenhouse | ok | 159 | 3 |
 | Scopio Labs | comeet | ok | 2 | 2 |
 | Scylladb | comeet | ok | 7 | 3 |
 | Sedric | comeet | ok | 3 | 2 |
