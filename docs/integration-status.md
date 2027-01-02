@@ -1,6 +1,6 @@
 # Integration Status
 
-_Generated: 2027-01-01 13:36 UTC_
+_Generated: 2027-01-02 12:07 UTC_
 
 **483 companies** scanned.
 
@@ -153,7 +153,7 @@ Redirect  |
 | HUMAN | ashby | 7 |
 | HYPR | greenhouse | 4 |
 | Home365 | bamboohr | 12 |
-| Human Interest | greenhouse | 46 |
+| Human Interest | greenhouse | 45 |
 | Hyperscience | ashby | 2 |
 | ISEE | lever | 31 |
 | Immuta | lever | 6 |
@@ -176,7 +176,7 @@ Redirect  |
 | Montecarlodata | ashby | 10 |
 | Multiverse | ashby | 20 |
 | Mysten Labs | ashby | 4 |
-| N26 | greenhouse | 17 |
+| N26 | greenhouse | 19 |
 | Navina | comeet | 15 |
 | Nift | greenhouse | 9 |
 | NightDragon | greenhouse | 43 |
@@ -226,7 +226,7 @@ Redirect  |
 | Vhive | comeet | 2 |
 | Virtru | greenhouse | 7 |
 | Volley | ashby | 1 |
-| Vonage (Israel) | greenhouse | 24 |
+| Vonage (Israel) | greenhouse | 25 |
 | Webbing | comeet | 19 |
 | Webselenese | comeet | 1 |
 | Western Digital | smartrecruiters | 100 |
@@ -360,7 +360,7 @@ Redirect  |
 | HUMAN | ashby | filtered_foreign | 7 | 0 |
 | HYPR | greenhouse | filtered_foreign | 4 | 0 |
 | Home365 | bamboohr | filtered_foreign | 12 | 0 |
-| Human Interest | greenhouse | filtered_foreign | 46 | 0 |
+| Human Interest | greenhouse | filtered_foreign | 45 | 0 |
 | Hyperscience | ashby | filtered_foreign | 2 | 0 |
 | ISEE | lever | filtered_foreign | 31 | 0 |
 | Immuta | lever | filtered_foreign | 6 | 0 |
@@ -383,7 +383,7 @@ Redirect  |
 | Montecarlodata | ashby | filtered_foreign | 10 | 0 |
 | Multiverse | ashby | filtered_foreign | 20 | 0 |
 | Mysten Labs | ashby | filtered_foreign | 4 | 0 |
-| N26 | greenhouse | filtered_foreign | 17 | 0 |
+| N26 | greenhouse | filtered_foreign | 19 | 0 |
 | Navina | comeet | filtered_foreign | 15 | 0 |
 | Nift | greenhouse | filtered_foreign | 9 | 0 |
 | NightDragon | greenhouse | filtered_foreign | 43 | 0 |
@@ -433,7 +433,7 @@ Redirect  |
 | Vhive | comeet | filtered_foreign | 2 | 0 |
 | Virtru | greenhouse | filtered_foreign | 7 | 0 |
 | Volley | ashby | filtered_foreign | 1 | 0 |
-| Vonage (Israel) | greenhouse | filtered_foreign | 24 | 0 |
+| Vonage (Israel) | greenhouse | filtered_foreign | 25 | 0 |
 | Webbing | comeet | filtered_foreign | 19 | 0 |
 | Webselenese | comeet | filtered_foreign | 1 | 0 |
 | Western Digital | smartrecruiters | filtered_foreign | 100 | 0 |
@@ -498,12 +498,12 @@ Redirect  |
 | Yellowbrick Data | greenhouse | empty | 0 | 0 |
 | eko | greenhouse | empty | 0 | 0 |
 | withco | ashby | empty | 0 | 0 |
-| About | greenhouse | ok | 242 | 5 |
+| About | greenhouse | ok | 240 | 5 |
 | Abra-it | comeet | ok | 39 | 1 |
 | Activefence | comeet | ok | 31 | 14 |
 | Afresh Technologies | greenhouse | ok | 13 | 2 |
 | Agora | comeet | ok | 7 | 4 |
-| Airwallex | ashby | ok | 516 | 5 |
+| Airwallex | ashby | ok | 512 | 5 |
 | Aka Food | comeet | ok | 1 | 1 |
 | Alchemy | ashby | ok | 14 | 1 |
 | Aligned | greenhouse | ok | 4 | 3 |
@@ -517,14 +517,14 @@ Redirect  |
 | Aqua Security | comeet | ok | 5 | 3 |
 | Arpeely | comeet | ok | 8 | 8 |
 | Askai | comeet | ok | 7 | 3 |
-| Asteralabs | greenhouse | ok | 175 | 44 |
+| Asteralabs | greenhouse | ok | 174 | 44 |
 | Atbayjobs | greenhouse | ok | 26 | 3 |
 | Atera | comeet | ok | 3 | 1 |
 | Augury | greenhouse | ok | 8 | 1 |
 | Autobrains | comeet | ok | 2 | 1 |
 | Autods | greenhouse | ok | 4 | 4 |
 | Automatit | comeet | ok | 17 | 2 |
-| Axon | greenhouse | ok | 444 | 3 |
+| Axon | greenhouse | ok | 443 | 3 |
 | Axonius | greenhouse | ok | 19 | 7 |
 | BioCatch | lever | ok | 13 | 5 |
 | Blinkops | comeet | ok | 12 | 3 |
@@ -685,9 +685,9 @@ Redirect  |
 | Skai | comeet | ok | 32 | 2 |
 | Speechify | greenhouse | ok | 246 | 246 |
 | Storyblok | greenhouse | ok | 8 | 8 |
-| Stripe | greenhouse | ok | 717 | 3 |
+| Stripe | greenhouse | ok | 716 | 3 |
 | Supercom | comeet | ok | 1 | 1 |
-| Superplay | comeet | ok | 14 | 11 |
+| Superplay | comeet | ok | 13 | 10 |
 | Surecomp | comeet | ok | 5 | 1 |
 | Sweet Security | greenhouse | ok | 9 | 3 |
 | TAU Ventures | greenhouse | ok | 59 | 1 |
@@ -699,7 +699,7 @@ Redirect  |
 | Terra | ashby | ok | 15 | 3 |
 | The Garage | ashby | ok | 16 | 1 |
 | Tomorrow | greenhouse | ok | 20 | 1 |
-| Torq | greenhouse | ok | 43 | 6 |
+| Torq | greenhouse | ok | 42 | 6 |
 | TriEye | comeet | ok | 4 | 4 |
 | Tripledot Studios | greenhouse | ok | 95 | 1 |
 | Truvid | comeet | ok | 2 | 2 |
